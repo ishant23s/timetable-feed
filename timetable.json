@@ -1,23 +1,14 @@
 {
-  "date": "2026-11-30",
-  "updated": "2026-11-30 06:45",
-  "note": "ISHANT MCS-C room changed to FCR 3 (was FCR 4). Vishakha BECG-G NCP-1 test 9:30-10:00 AM online (Lab 2) during class.",
-  "ishant": [
-    {
-      "subject": "MCS-C",
-      "start": "07:30",
-      "end": "10:05",
-      "teacher": "Dr. Mathivanan P",
-      "room": "FCR 3",
-      "status": ""
-    }
-  ],
+  "date": "2026-12-01",
+  "updated": "2026-12-01 06:45",
+  "note": "Vishakha has an extra MCS-G session 7:45-9:00 AM (FCR 1).",
+  "ishant": [],
   "vishakha": [
     {
-      "subject": "BECG-G",
-      "start": "07:30",
-      "end": "10:05",
-      "teacher": "Dr Satya Thangvel",
+      "subject": "MCS-G",
+      "start": "07:45",
+      "end": "09:00",
+      "teacher": "Prof. Sureshbabu",
       "room": "FCR 1",
       "status": ""
     }
