@@ -1,14 +1,23 @@
 {
-  "date": "2026-12-01",
-  "updated": "2026-12-01 06:45",
-  "note": "Vishakha has an extra MCS-G session 7:45-9:00 AM (FCR 1).",
-  "ishant": [],
+  "date": "2026-12-02",
+  "updated": "2026-12-02 06:45",
+  "note": "ISHANT LEB-C room changed to FCR 3 (was FCR 4).",
+  "ishant": [
+    {
+      "subject": "LEB-C",
+      "start": "10:50",
+      "end": "13:30",
+      "teacher": "Dr. Manisha Singh",
+      "room": "FCR 3",
+      "status": ""
+    }
+  ],
   "vishakha": [
     {
-      "subject": "MCS-G",
-      "start": "07:45",
-      "end": "09:00",
-      "teacher": "Prof. Sureshbabu",
+      "subject": "BM-B",
+      "start": "15:10",
+      "end": "17:50",
+      "teacher": "Dr. J. Clement Sudhahar",
       "room": "FCR 1",
       "status": ""
     }
