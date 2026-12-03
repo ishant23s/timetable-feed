@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-02",
-  "updated": "2026-12-02 06:45",
-  "note": "ISHANT LEB-C room changed to FCR 3 (was FCR 4).",
+  "date": "2026-12-03",
+  "updated": "2026-12-03 06:45",
+  "note": "PA-A room changed to FCR 3 (was FCR 4) for both.",
   "ishant": [
     {
-      "subject": "LEB-C",
-      "start": "10:50",
-      "end": "13:30",
-      "teacher": "Dr. Manisha Singh",
+      "subject": "PA-A",
+      "start": "11:50",
+      "end": "14:55",
+      "teacher": "Dr. Ramesh M",
       "room": "FCR 3",
       "status": ""
     }
   ],
   "vishakha": [
     {
-      "subject": "BM-B",
-      "start": "15:10",
-      "end": "17:50",
-      "teacher": "Dr. J. Clement Sudhahar",
-      "room": "FCR 1",
+      "subject": "PA-A",
+      "start": "11:50",
+      "end": "14:55",
+      "teacher": "Dr. Ramesh M",
+      "room": "FCR 3",
       "status": ""
     }
   ]
