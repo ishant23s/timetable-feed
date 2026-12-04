@@ -1,25 +1,32 @@
 {
-  "date": "2026-12-03",
-  "updated": "2026-12-03 06:45",
-  "note": "PA-A room changed to FCR 3 (was FCR 4) for both.",
+  "date": "2026-12-04",
+  "updated": "2026-12-04 06:45",
+  "note": "BECG-C moved to FCR 3 and BFI-B to SCR 3 (both were FCR 4).",
   "ishant": [
     {
-      "subject": "PA-A",
-      "start": "11:50",
-      "end": "14:55",
-      "teacher": "Dr. Ramesh M",
+      "subject": "BECG-C",
+      "start": "09:00",
+      "end": "11:40",
+      "teacher": "Prof. Sunil Pillai",
       "room": "FCR 3",
+      "status": ""
+    },
+    {
+      "subject": "BFI-B",
+      "start": "13:40",
+      "end": "16:20",
+      "teacher": "Dr. Girish G P",
+      "room": "SCR 3",
+      "status": ""
+    },
+    {
+      "subject": "MCS-C",
+      "start": "16:30",
+      "end": "17:45",
+      "teacher": "Dr. Mathivanan P",
+      "room": "Online · Lab 1",
       "status": ""
     }
   ],
-  "vishakha": [
-    {
-      "subject": "PA-A",
-      "start": "11:50",
-      "end": "14:55",
-      "teacher": "Dr. Ramesh M",
-      "room": "FCR 3",
-      "status": ""
-    }
-  ]
+  "vishakha": []
 }
