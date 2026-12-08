@@ -1,25 +1,7 @@
 {
-  "date": "2026-12-07",
-  "updated": "2026-12-07 06:45",
-  "note": "Ishant MCS-C room changed to FCR 3 (was FCR 4)",
-  "ishant": [
-    {
-      "subject": "MCS-C",
-      "start": "09:00",
-      "end": "11:40",
-      "teacher": "Dr. Mathivanan P",
-      "room": "FCR 3",
-      "status": ""
-    }
-  ],
-  "vishakha": [
-    {
-      "subject": "BECG-G",
-      "start": "09:00",
-      "end": "11:40",
-      "teacher": "Dr. Satya Thangvel",
-      "room": "FCR 1",
-      "status": ""
-    }
-  ]
+  "date": "2026-12-08",
+  "updated": "2026-12-08 06:45",
+  "note": "",
+  "ishant": [],
+  "vishakha": []
 }
