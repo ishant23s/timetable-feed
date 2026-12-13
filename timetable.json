@@ -1,24 +1,15 @@
 {
-  "date": "2026-12-10",
-  "updated": "2026-12-10 06:45",
-  "note": "PA-A room changed to FCR 3 (was FCR 4) for both",
-  "ishant": [
-    {
-      "subject": "PA-A",
-      "start": "11:50",
-      "end": "14:55",
-      "teacher": "Dr. Ramesh M",
-      "room": "FCR 3",
-      "status": ""
-    }
-  ],
+  "date": "2026-12-13",
+  "updated": "2026-12-13 06:45",
+  "note": "Vishakha: BM-B extra session",
+  "ishant": [],
   "vishakha": [
     {
-      "subject": "PA-A",
-      "start": "11:50",
-      "end": "14:55",
-      "teacher": "Dr. Ramesh M",
-      "room": "FCR 3",
+      "subject": "BM-B",
+      "start": "16:30",
+      "end": "17:45",
+      "teacher": "Dr. J. Clement Sudhahar",
+      "room": "FCR 1",
       "status": ""
     }
   ]
