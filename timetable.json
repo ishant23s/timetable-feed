@@ -1,7 +1,33 @@
 {
-  "date": "2026-12-20",
-  "updated": "2026-12-20 06:45",
+  "date": "2026-12-21",
+  "updated": "2026-12-21 06:45",
   "note": "",
-  "ishant": [],
-  "vishakha": []
+  "ishant": [
+    {
+      "subject": "MCS-C",
+      "start": "09:00",
+      "end": "11:40",
+      "teacher": "Dr. Mathivanan P",
+      "room": "FCR 4",
+      "status": ""
+    },
+    {
+      "subject": "MCS-C NCP-2 TEST",
+      "start": "09:00",
+      "end": "10:00",
+      "teacher": "Dr. Mathivanan P",
+      "room": "FCR 4",
+      "status": ""
+    }
+  ],
+  "vishakha": [
+    {
+      "subject": "BECG-G",
+      "start": "09:00",
+      "end": "11:40",
+      "teacher": "Dr. Satya Thangavel",
+      "room": "FCR 1",
+      "status": ""
+    }
+  ]
 }
