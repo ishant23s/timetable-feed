@@ -1,40 +1,7 @@
 {
-  "date": "2026-12-25",
-  "updated": "2026-12-25 06:45",
-  "note": "ISHANT: BFI-B extra sessions in FCR 3; BECG-C and afternoon BFI-B marked HOLIDAY.",
-  "ishant": [
-    {
-      "subject": "BFI-B EXTRA",
-      "start": "09:00",
-      "end": "10:15",
-      "teacher": "Dr. Girish G P",
-      "room": "FCR 3",
-      "status": ""
-    },
-    {
-      "subject": "BECG-C",
-      "start": "09:00",
-      "end": "11:40",
-      "teacher": "Prof. Sunil Pillai",
-      "room": "FCR 4",
-      "status": "HOLIDAY"
-    },
-    {
-      "subject": "BFI-B EXTRA",
-      "start": "10:25",
-      "end": "13:05",
-      "teacher": "Dr. Girish G P",
-      "room": "FCR 3",
-      "status": ""
-    },
-    {
-      "subject": "BFI-B",
-      "start": "13:40",
-      "end": "16:20",
-      "teacher": "Dr. Girish G P",
-      "room": "FCR 4",
-      "status": "HOLIDAY"
-    }
-  ],
+  "date": "2026-12-29",
+  "updated": "2026-12-29 06:45",
+  "note": "",
+  "ishant": [],
   "vishakha": []
 }
